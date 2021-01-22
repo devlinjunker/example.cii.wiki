@@ -1,5 +1,6 @@
 Welcome to the example.cii project! This project is an example and template for starting a project that passes the Core Infrastructure Initiative Criteria. This includes:
  - Standardized Documentation Templates
+ - README Files Synced to Wiki
  - Semantic Versioning (Enforced by Git Hooks and Github Actions)
  - Semi-Automated Releases and Change Logs
  - Automated Test Suites (for Bash Scripts)
