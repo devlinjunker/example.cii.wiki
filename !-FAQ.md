@@ -11,7 +11,7 @@ The Core Infrastructure Initiative defines a set of [best practices](https://bes
 ## How Do I Use This Project?
 This can be used to help kick start your own project with basic steps for following CII best practices. You should be able to fork this project to your own repository and then continue to follow the CII guidelines to produce your own software that meets these criteria.
 
-If you would like to use this a starting point for your own project, follow the steps in the [README](https://github.com/devlinjunker/example.cii#quick-setuprun) and the [Github Semantic Versioning Template setup steps]()
+If you would like to use this a starting point for your own project, follow the steps in the [README](https://github.com/devlinjunker/example.cii#quick-setuprun) and the [Github Semantic Versioning Template - New Project steps]
 
 
 ## Why Lint and Test Bash Scripts?
