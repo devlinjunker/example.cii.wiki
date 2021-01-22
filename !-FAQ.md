@@ -11,4 +11,4 @@ The Core Infrastructure Initiative defines a set of [best practices](https://bes
 
 
 ## How Do I Use This Project?
-If you would like to use this a starting point for your own project, follow the steps in the [README](https://github.com/devlinjunker/example.cii#quick-setuprun) and the [Github Semantic Versioning Template setup steps]
+If you would like to use this a starting point for your own project, follow the steps in the [README](https://github.com/devlinjunker/example.cii#quick-setuprun) and the [Github Semantic Versioning Template setup steps]()
