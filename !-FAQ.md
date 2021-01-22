@@ -12,3 +12,7 @@ The Core Infrastructure Initiative defines a set of [best practices](https://bes
 This can be used to help kick start your own project with basic steps for following CII best practices. You should be able to fork this project to your own repository and then continue to follow the CII guidelines to produce your own software that meets these criteria.
 
 If you would like to use this a starting point for your own project, follow the steps in the [README](https://github.com/devlinjunker/example.cii#quick-setuprun) and the [Github Semantic Versioning Template setup steps]()
+
+
+## Why Lint and Test Bash Scripts?
+Static Code Analysis and Automated Testing are important components of passing the CII 100%. Most projects can use bash scripts to help with some part of their process or component of their project. We are setting the tone for the standard of development the project expects by linting and testing these script files, encouraging any additional development tools be documented, standardized and quality controller to the same level as these script files.
