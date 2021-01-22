@@ -15,4 +15,6 @@ If you would like to use this a starting point for your own project, follow the 
 
 
 ## Why Lint and Test Bash Scripts?
-Static Code Analysis and Automated Testing are important components of passing the CII 100%. Most projects can use bash scripts to help with some part of their process or component of their project. We are setting the tone for the standard of development the project expects by linting and testing these script files, encouraging any additional development tools be documented, standardized and quality controller to the same level as these script files.
+1. Static Code Analysis and Automated Testing are important components of passing the CII 100%. 
+2. Most projects can use bash scripts to help with some part of their process or component of their project. 
+3. We are setting the tone for the standard of development the project expects by linting and testing these script files, encouraging any additional development tools be documented, standardized and quality controlled to the same level as these script files.
