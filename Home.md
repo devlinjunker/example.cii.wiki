@@ -10,6 +10,6 @@ This includes:
  - Automated Test Suites (for Bash Scripts)
  - Static Code Analysis (Linting Bash Scripts)
 
-See the [FAQ](!-FAQ) or [Submit an Issue](https://github.com/devlinjunker/example.cii/issues/new/choose) for help using this project.
+**See the [FAQ](!-FAQ) or [Submit an Issue](https://github.com/devlinjunker/example.cii/issues/new/choose) for help using this project.**
 
 Based off of [Github Semantic Versioning Template](https://github.com/devlinjunker/template.github.semver)
