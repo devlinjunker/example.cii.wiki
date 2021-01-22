@@ -1,3 +1,10 @@
-Welcome to the example.cii wiki!
+Welcome to the example.cii project! This project is an example and template for starting a project that passes the Core Infrastructure Initiative Criteria. This includes:
+ - Standardized Documentation Templates
+ - Semantic Versioning (Enforced by Git Hooks and Github Actions)
+ - Semi-Automated Releases and Change Logs
+ - Automated Test Suites (for Bash Scripts)
+ - Static Code Analysis (Linting Bash Scripts)
 
-Initializing to test if wiki-sync action 
+See the [FAQ](!-FAQ) or [Submit an Issue](https://github.com/devlinjunker/example.cii/issues/new/choose) for help using this project.
+
+Based off of [Github Semantic Versioning Template](https://github.com/devlinjunker/template.github.semver)
