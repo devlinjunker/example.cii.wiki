@@ -5,5 +5,10 @@ This can also be used to help kick start your own project with basic steps for f
 
 **Note:** Some criteria that are skipped due to not producing software (aside from shell scripts), these should be reviewed if you use this project as a starting point for your own project that passes the CII Criteria.
 
+
 ## What is CII?
 The Core Infrastructure Initiative defines a set of [best practices](https://bestpractices.coreinfrastructure.org/en/criteria/0) for programming projects. These steps can be completed to show that your project has documentation and standardized procedures that are likely to produce higher-quality secure software.
+
+
+## How Do I Use This Project?
+If you would like to use this a starting point for your own project, follow the steps in the [README](https://github.com/devlinjunker/example.cii#quick-setuprun) and the [Github Semantic Versioning Template setup steps]
