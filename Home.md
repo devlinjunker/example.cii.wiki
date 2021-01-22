@@ -1,4 +1,6 @@
-Welcome to the example.cii project! This project is an example and template for starting a project that passes the [Core Infrastructure Initiative Criteria](https://bestpractices.coreinfrastructure.org/en/criteria/0). 
+## Welcome to the example.cii project! 
+
+This project is an example and template for starting a project that passes the [Core Infrastructure Initiative Criteria](https://bestpractices.coreinfrastructure.org/en/criteria/0). 
 
 This includes:
  - Standardized Documentation Templates
