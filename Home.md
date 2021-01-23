@@ -3,9 +3,10 @@
 This project is an example and template for starting a project that passes the [Core Infrastructure Initiative Criteria](https://bestpractices.coreinfrastructure.org/en/criteria/0). 
 
 This includes:
- - Standardized Process and Documentation Templates
+ - Standardized Process and FOSS Documentation Templates
  - Semantic Versioning (Enforced by Git Hooks and Github Actions)
  - Semi-Automated Releases and Change Logs (with Github Actions)
+ - Issue Templates and Reporting Capabilities
  - Automated Test Suites (for Bash Scripts)
  - Static Code Analysis (Linting Bash Scripts)
 
