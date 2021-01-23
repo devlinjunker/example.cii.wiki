@@ -14,7 +14,7 @@ This can be used to help kick start your own project with basic steps for follow
 If you would like to use this a starting point for your own project, follow the steps in the [README](https://github.com/devlinjunker/example.cii#quick-setuprun) and the [Github Semantic Versioning Template - New Project Steps](https://github.com/devlinjunker/template.github.semver#steps-for-new-project)
 
 
-## Why Lint and Test Bash Scripts?
+## Why Lint and Test Bash/Shell Scripts?
 1. Static Code Analysis and Automated Testing are important components of passing the CII 100%. 
 2. Most projects can use bash scripts to help with some part of their process or component of their project. 
 3. We are setting the tone for the standard of development the project expects by linting and testing these script files, encouraging any additional development tools be documented, standardized and quality controlled to the same level as these script files.
