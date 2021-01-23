@@ -1,7 +1,7 @@
 ## What is This Project?
 This is an example of a project that passes the [CII Criteria 100%](https://bestpractices.coreinfrastructure.org/en/projects/4558). 
 
-**Note:** Some criteria that are skipped due to not producing software (aside from shell scripts), these should be reviewed if you use this project as a starting point for your own project that passes the CII Criteria.
+**Note:** Some criteria are skipped due to not producing software (aside from shell scripts), these should be reviewed if you use this project as a starting point for your own project that passes the CII Criteria.
 
 
 ## What is CII?
