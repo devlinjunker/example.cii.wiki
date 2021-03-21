@@ -20,4 +20,4 @@ If you would like to use this a starting point for your own project, follow the 
 3. We are setting the tone for the standard of development the project expects by linting and testing these script files, encouraging any additional development tools be documented, standardized and quality controlled to the same level as these script files.
 
 ## How Do I Create (Semantic Versioned) Releases?
-See [this Wiki Page](https://github.com/devlinjunker/template.github.semver/wiki/Release) from the [template.github.semver](https://github.com/devlinjunker/template.github.semver/) project.
+See [this Wiki Page](https://github.com/devlinjunker/template.github.semver/wiki/Release) from the [Github Semantic Versioning Template](https://github.com/devlinjunker/template.github.semver/) project.
